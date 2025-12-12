@@ -1,0 +1,20 @@
+.swiper-pagination-bullet {
+  width: 5px;
+  height: 5px;
+  background: #b0c4ff;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  transform: scale(1.4);
+  background: #1d4ed8; /* biru tailwind */
+  opacity: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
